@@ -60,7 +60,7 @@ h1{font-size:clamp(36px,9vw,52px);margin-bottom:8px}
 <svg class="fl tl" viewBox="0 0 400 300" aria-hidden="true"><use href="#sprig" width="90" height="200" transform="translate(260 40) rotate(78)"/><use href="#sprig" width="80" height="190" transform="translate(330 20) rotate(100)" opacity=".8"/><use href="#sprig" width="80" height="180" transform="translate(120 285) rotate(190)"/><use href="#rose" x="20" y="20" width="140" height="140"/><use href="#cream" x="135" y="10" width="115" height="115"/><use href="#rose" x="238" y="28" width="78" height="78"/><use href="#daisy" x="110" y="112" width="74" height="74"/><use href="#cream" x="38" y="148" width="76" height="76"/><use href="#daisy" x="308" y="70" width="46" height="46"/></svg>
 <svg class="fl br" viewBox="0 0 400 300" aria-hidden="true"><use href="#sprig" width="90" height="200" transform="translate(280 30) rotate(82)"/><use href="#sprig" width="80" height="180" transform="translate(110 300) rotate(185)"/><use href="#cream" x="25" y="15" width="140" height="140"/><use href="#rose" x="140" y="20" width="110" height="110"/><use href="#rose" x="40" y="142" width="80" height="80"/><use href="#daisy" x="236" y="45" width="66" height="66"/></svg>
 
-<div class="head"><h1 id="titulo"></h1><p id="dias"></p><a id="cancion" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 18V5l11-2v13" fill="none" stroke="currentColor" stroke-width="2.4"/><ellipse cx="6" cy="18" rx="3.4" ry="2.7" fill="currentColor"/><ellipse cx="17" cy="16" rx="3.4" ry="2.7" fill="currentColor"/></svg>Pon nuestra canción</a><div id="video" hidden></div></div>
+<div class="head"><h1 id="titulo"></h1><p id="dias"></p><a id="cancion" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 18V5l11-2v13" fill="none" stroke="currentColor" stroke-width="2.4"/><ellipse cx="6" cy="18" rx="3.4" ry="2.7" fill="currentColor"/><ellipse cx="17" cy="16" rx="3.4" ry="2.7" fill="currentColor"/></svg>Pon nuestra canción</a></div>
 <div class="objs" id="objs">
 <button data-k="carta"><svg viewBox="0 0 124 116"><path d="M14 36 116 28 122 98 20 106Z" fill="#2a0411" opacity=".4"/><path d="M8 28 110 20 116 90 14 98Z" fill="url(#pap)"/><path d="M14 98 56 56 68 55 116 90" fill="none" stroke="#d9b3a2" stroke-width="2"/><path d="M8 28 63 68 110 20Z" fill="#fffaf4" stroke="#d9b3a2" stroke-width="1.5"/><circle cx="63" cy="65" r="14" fill="#c42a4b"/><path d="M63 73C52 65 56 57 63 62 70 57 74 65 63 73Z" fill="#ff9aa9"/></svg><b>La carta</b><span class="ok">✓</span></button>
 <button data-k="amo"><svg viewBox="0 0 124 116"><path d="M66 52C76 80 66 98 56 116" fill="none" stroke="#6f9a74" stroke-width="5" stroke-linecap="round"/><path d="M69 84C88 82 98 70 98 60 80 60 70 70 69 84Z" fill="#4d7a5c"/><use href="#rose" x="18" y="-6" width="90" height="90"/></svg><b>Lo que amo de ti</b><span class="ok">✓</span></button>
@@ -68,8 +68,17 @@ h1{font-size:clamp(36px,9vw,52px);margin-bottom:8px}
 <button data-k="fotos"><svg viewBox="0 0 124 116"><g transform="rotate(-12 50 60)"><path d="M14 16h62v78H14z" fill="#f3d9c9"/><path d="M20 22h50v50H20z" fill="#1f6f78"/></g><g transform="rotate(8 74 60)"><path d="M46 20h64v80H46z" fill="#2a0411" opacity=".35"/><path d="M42 14h64v80H42z" fill="#fffaf4"/><path d="M48 20h52v52H48z" fill="#ff9d7a"/><circle cx="82" cy="42" r="10" fill="#ffe2a0"/><path d="M48 60q14-14 27-3t25-4v19H48z" fill="#8d2347"/></g></svg><b>Nosotros en fotos</b><span class="ok">✓</span></button>
 <button data-k="suenos"><svg viewBox="0 0 124 116"><ellipse cx="68" cy="108" rx="42" ry="7" fill="#2a0411" opacity=".45"/><path d="M36 26h52c0 10 12 12 12 26v46q0 10-10 10H34q-10 0-10-10V52c0-14 12-16 12-26Z" fill="url(#glass)" stroke="#ffe9ef" stroke-opacity=".7" stroke-width="2"/><g stroke="#3b0819" stroke-opacity=".15"><path d="m32 84 24-8 5 14-24 8z" fill="#ffc24b"/><path d="m60 92 26-6 3 13-25 5z" fill="#f58d9f"/><path d="m44 64 22 6-4 14-22-7z" fill="#fff3ea"/><path d="m68 66 21-7 5 14-22 7z" fill="#5fb0b0"/></g><path d="M32 12h60v14H32z" fill="#c98a5b"/><path d="M32 20h60v6H32z" fill="#a4683f"/><path d="M33 44v40" stroke="#fff" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"/></svg><b>Nuestros sueños</b><span class="ok">✓</span></button>
 </div>
-<p class="note" id="nota"></p>
+<div id="video" hidden></div><p class="note" id="nota"></p>
 </main>
+<style>
+#portada{position:fixed;inset:0;z-index:8;width:100%;background:radial-gradient(circle at 50% 35%,#8f2445,#5b1029 65%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:24px;text-align:center;transition:opacity .7s,transform .7s}
+#portada.ya{opacity:0;transform:scale(1.08);pointer-events:none}
+#portada svg{width:min(70vw,300px);overflow:visible;animation:flota 3.5s ease-in-out infinite}
+#portada strong{font:400 clamp(34px,8.5vw,50px)/1.08 Gloock,Georgia,serif}
+@keyframes flota{50%{transform:translateY(-10px)}}
+#video{text-align:center}
+</style>
+<button id="portada"><svg viewBox="0 0 220 170" aria-hidden="true"><path d="M24 58h180v110H24z" fill="#2a0411" opacity=".4"/><path d="M16 48h188v112H16z" fill="url(#pap)"/><path d="M16 160 92 98h36l76 62" fill="none" stroke="#d9b3a2" stroke-width="2.5"/><path d="M16 48 110 122 204 48Z" fill="#fffaf4" stroke="#d9b3a2" stroke-width="2"/><use href="#cream" x="42" y="6" width="66" height="66"/><use href="#cream" x="112" y="6" width="66" height="66"/><use href="#rose" x="66" y="-14" width="88" height="88"/></svg><strong>Tengo algo para ti</strong><span>Sube el volumen</span><span class="go">Ábrelo</span></button>
 <div class="bar"><span id="prog" aria-live="polite"></span><button class="go" id="fin" disabled>Lo último</button></div>
 
 <style>
@@ -132,13 +141,14 @@ const D={
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const foto=(f,x)=>f=='dibujo'?`<svg class="ph" style="padding:0;background:#1f6f78" viewBox="0 0 112 112" aria-hidden="true"><circle cx="88" cy="22" r="10" fill="#ffe2a0"/><path d="M22 58c0-34 68-34 68 0z" fill="#f0a04b"/><g fill="#fff3ea"><ellipse cx="44" cy="44" rx="3" ry="2"/><ellipse cx="57" cy="39" rx="3" ry="2"/><ellipse cx="69" cy="46" rx="3" ry="2"/></g><path d="M18 58h76l-6 8-9-4-10 6-11-6-10 6-11-6-10 5z" fill="#8cc07a"/><path d="M20 68h72v10H20z" fill="#6b2a1c"/><path d="M22 81h68q0 13-12 13H34q-12 0-12-13Z" fill="#f0a04b"/></svg>`:f?`<img class="ph" style="padding:0" src="${esc(f)}" alt="${esc(x)}">`:'<div class="ph">Aquí va su foto</div>';
-const KEY='mesa-abiertos';let seen=new Set();
-try{seen=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch{}
+let seen=new Set();
 const bs=[...document.querySelectorAll('[data-k]')];
 $('titulo').textContent=D.titulo;$('nota').textContent=D.nota;
 if(D.cancion){$('cancion').href=D.cancion;$('cancion').hidden=false;
- $('cancion').onclick=e=>{e.preventDefault();const id=D.cancion.split('/').pop().split('?')[0];$('cancion').hidden=true;$('video').hidden=false;
-  $('video').innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&playsinline=1&loop=1&playlist=${id}" title="Nuestra canción" allow="autoplay; encrypted-media; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe><a href="${D.cancion}" target="_blank" rel="noopener">Si no suena, ábrela en YouTube</a>`}}
+ const suena=()=>{const id=D.cancion.split('/').pop().split('?')[0];$('cancion').hidden=true;$('video').hidden=false;
+  $('video').innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&playsinline=1&loop=1&playlist=${id}" title="Nuestra canción" allow="autoplay; encrypted-media; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe><a href="${D.cancion}" target="_blank" rel="noopener">Si no suena, ábrela en YouTube</a>`};
+ $('cancion').onclick=e=>{e.preventDefault();suena()};
+ $('portada').onclick=()=>{$('portada').classList.add('ya');setTimeout(()=>$('portada').remove(),800);suena()}}
 let sub=D.subtitulo;
 if(D.desde){const[a,m,d]=D.desde.split('-').map(Number),h=new Date();sub=`${Math.round((Date.UTC(h.getFullYear(),h.getMonth(),h.getDate())-Date.UTC(a,m-1,d))/864e5).toLocaleString('es')} días juntos. `+sub}
 $('dias').textContent=sub;
@@ -161,7 +171,7 @@ const V={
  final:{t:'Lo último',h:()=>`<div class="mid"><svg viewBox="0 0 220 110" width="220" aria-hidden="true"><use href="#cream" x="10" y="25" width="75" height="75"/><use href="#cream" x="135" y="25" width="75" height="75"/><use href="#rose" x="58" y="2" width="104" height="104"/></svg><h3 style="font-size:36px;margin:18px 0 12px">${esc(D.final.t)}</h3><p class="hand">${esc(D.final.x)}</p></div>`,go:petals}
 };
 const open=k=>{const v=V[k];$('dt').textContent=v.t;$('cont').innerHTML=v.h();$('dlg').showModal();$('dlg').scrollTop=0;v.go?.();
- if(k!='final'){seen.add(k);try{localStorage.setItem(KEY,JSON.stringify([...seen]))}catch{}paint()}};
+ if(k!='final'){seen.add(k);paint()}};
 bs.forEach(b=>b.onclick=()=>open(b.dataset.k));
 $('fin').onclick=()=>open('final');$('cerrar').onclick=()=>$('dlg').close();
 $('dlg').onclick=e=>{if(e.target==$('dlg'))$('dlg').close()};
